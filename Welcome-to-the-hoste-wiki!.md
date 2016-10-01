@@ -1,5 +1,9 @@
 # HOSTE
 
+## INSTALLATION
+
+``` pip install hoste ```
+
 ## USAGE (-h, --help, or empty)
 
 `````ruby
