@@ -1,8 +1,5 @@
 # HOSTE
 
-
-Welcome to the hoste wiki!
-
 ## USAGE (-h, --help, or empty)
 
 `````ruby
