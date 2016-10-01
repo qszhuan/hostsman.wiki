@@ -1,4 +1,6 @@
 # HOSTE
+
+
 Welcome to the hoste wiki!
 
 ## USAGE (-h, --help, or empty)
@@ -43,7 +45,7 @@ fe80::1%lo0    	localhost
 Check one hostname:
 
 `````sh
-(pypi) ➜  hoste git:(master) hoste -c localhost
+➜  ~ hoste -c localhost
 # Search result:
 127.0.0.1      	localhost
 ::1             localhost
@@ -53,7 +55,7 @@ fe80::1%lo0    	localhost
 Check multiple hostnames:
 
 `````sh
-(pypi) ➜  hoste git:(master) ✗ hoste -c localhost my.local
+➜  ~ hoste -c localhost my.local
 # Search result:
 127.0.0.1      	localhost
 ::1             localhost
@@ -80,9 +82,35 @@ Insert hostname with default ip(127.0.0.1):
 255.255.255.255	broadcasthost
 ::1             localhost
 fe80::1%lo0    	localhost
-127.0.0.1      	my.local
-127.0.0.1      	my.local2
-192.1.1.3      	my.local3
 127.0.0.1      	local.test
-➜  ~
 `````
+
+Insert hostname with ip:
+
+```sh
+➜  ~ sudo hoste -i local.test2:192.168.1.12
+# Insert mapping:
+> inserted local.test2:192.168.1.12
+```
+
+Insert multiple hostname:ips:
+
+```sh
+➜  ~ sudo hoste -i local.a.com:192.168.1.12 local.b.com
+# Insert mapping:
+> inserted local.a.com:192.168.1.12
+> inserted local.b.com
+```
+
+
+## DELETE
+
+Remove hostname from `hosts` file
+
+```sh
+➜  ~ sudo hoste -r local.test
+# Remove mapping:
+## removed local.test, backup file: /etc/hosts-2016.10.01.14.00.14.383917
+```
+
+**For every remove operation, if the hostname to be removed can be found in the hosts file, a backup file will be created before the removal operation. **
