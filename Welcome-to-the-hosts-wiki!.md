@@ -72,7 +72,7 @@ Insert hostname with default ip(127.0.0.1):
 ➜  ~ sudo hosts -i local.test
 # Insert mapping:
 > inserted local.test
-➜  ~ hoste -l
+➜  ~ hosts -l
 ##
 # Host Database
 #
