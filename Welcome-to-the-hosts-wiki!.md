@@ -1,13 +1,13 @@
-# HOSTE
+# HOSTS
 
 ## INSTALLATION
 
-``` pip install hoste ```
+``` pip install hosts ```
 
 ## USAGE (-h, --help, or empty)
 
 `````ruby
-usage: hoste [-h] [-l | -c HOSTNAME [HOSTNAME ...] | -i HOSTNAME[:IP]
+usage: hosts [-h] [-l | -c HOSTNAME [HOSTNAME ...] | -i HOSTNAME[:IP]
              [HOSTNAME[:IP] ...] | -r HOSTNAME [HOSTNAME ...]]
 
 Add, remove or list mappings in hosts file
@@ -25,10 +25,10 @@ optional arguments:
 
 ## LIST (-h, --list)
 
-Run `hoste -l`, get the output:
+Run `hosts -l`, get the output:
 
 ``````sh
-(pypi) ➜  hoste git:(master) hoste -l
+(pypi) ➜  hosts  git:(master) hosts -l
 ##
 # Host Database
 #
@@ -46,7 +46,7 @@ fe80::1%lo0    	localhost
 Check one hostname:
 
 `````sh
-➜  ~ hoste -c localhost
+➜  ~ hosts -c localhost
 # Search result:
 127.0.0.1      	localhost
 ::1             localhost
@@ -56,7 +56,7 @@ fe80::1%lo0    	localhost
 Check multiple hostnames:
 
 `````sh
-➜  ~ hoste -c localhost my.local
+➜  ~ hosts -c localhost my.local
 # Search result:
 127.0.0.1      	localhost
 ::1             localhost
@@ -69,7 +69,7 @@ fe80::1%lo0    	localhost
 Insert hostname with default ip(127.0.0.1):
 
 `````sh
-➜  ~ sudo hoste -i local.test
+➜  ~ sudo hosts -i local.test
 # Insert mapping:
 > inserted local.test
 ➜  ~ hoste -l
@@ -89,7 +89,7 @@ fe80::1%lo0    	localhost
 Insert hostname with ip:
 
 ```sh
-➜  ~ sudo hoste -i local.test2:192.168.1.12
+➜  ~ sudo hosts -i local.test2:192.168.1.12
 # Insert mapping:
 > inserted local.test2:192.168.1.12
 ```
@@ -97,7 +97,7 @@ Insert hostname with ip:
 Insert multiple hostname:ips:
 
 ```sh
-➜  ~ sudo hoste -i local.a.com:192.168.1.12 local.b.com
+➜  ~ sudo hosts -i local.a.com:192.168.1.12 local.b.com
 # Insert mapping:
 > inserted local.a.com:192.168.1.12
 > inserted local.b.com
@@ -109,7 +109,7 @@ Insert multiple hostname:ips:
 Remove hostname from `hosts` file
 
 ```sh
-➜  ~ sudo hoste -r local.test
+➜  ~ sudo hosts -r local.test
 # Remove mapping:
 ## removed local.test, backup file: /etc/hosts-2016.10.01.14.00.14.383917
 ```
