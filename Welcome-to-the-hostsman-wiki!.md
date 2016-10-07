@@ -1,4 +1,4 @@
-# HOSTS
+# HOSTSMAN
 
 ## INSTALLATION
 
