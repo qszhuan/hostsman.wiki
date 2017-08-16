@@ -114,4 +114,4 @@ Remove hostname from `hosts` file
 ## removed local.test, backup file: /etc/hosts-2016.10.01.14.00.14.383917
 ```
 
-**For every _add/remove_ operation, if the hostname to be removed can be found in the hosts file, a backup file will be created before the removal operation.**
+**For every _add/remove_ operation, there will be a backup file created on the same folder of the hosts file.**
